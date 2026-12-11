@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Закрытая витрина: декабрь 2026 — январь 2027 · Денис Тарасов</title>
+<meta name="description" content="Скидки и старты продаж декабря, изменения по недвижимости с 1 января 2027 года и бесплатный разбор ситуации из любого города России.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Скидки декабря и изменения с 1 января · Денис Тарасов">
+<meta property="og:description" content="Короткая витрина по недвижимости: главные предложения декабря, новые правила с 2027 года, бесплатная консультация из любого города и бонус 15 000 ₽ за рекомендацию.">
+<meta property="og:url" content="https://denistarasovspb.github.io/podarok/">
+<meta property="og:image" content="https://denistarasovspb.github.io/podarok/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root, [data-theme="dark"] {
+    --bg: #07090f;
+    --shell: rgba(255, 255, 255, 0.038);
+    --shell-border: rgba(255, 255, 255, 0.085);
+    --core: #10141f;
+    --core-2: #151b2a;
+    --inner-hi: rgba(255, 255, 255, 0.11);
+    --text: #f5f7fb;
+    --muted: #98a2b8;
+    --pill-bg: rgba(255, 255, 255, 0.06);
+    --emerald: #2ee59d;
+    --emerald-bg: rgba(46, 229, 157, 0.14);
+    --emerald-glow: rgba(46, 229, 157, 0.22);
+    --cyan: #4cc9ff;
+    --cyan-bg: rgba(76, 201, 255, 0.15);
+    --cyan-glow: rgba(76, 201, 255, 0.25);
+    --amber: #ffb84d;
+    --amber-bg: rgba(255, 184, 77, 0.15);
+    --amber-glow: rgba(255, 184, 77, 0.22);
+    --coral: #ff6b6b;
+    --coral-bg: rgba(255, 107, 107, 0.16);
+    --coral-glow: rgba(255, 107, 107, 0.24);
+    --violet: #b088ff;
+    --violet-bg: rgba(176, 136, 255, 0.15);
+    --backdrop: rgba(4, 6, 11, 0.76);
+  }
+
+  [data-theme="light"] {
+    --bg: #f4f3ef;
+    --shell: rgba(18, 24, 38, 0.045);
+    --shell-border: rgba(18, 24, 38, 0.09);
+    --core: #ffffff;
+    --core-2: #f9f8f5;
+    --inner-hi: rgba(255, 255, 255, 0.9);
+    --text: #121621;
+    --muted: #5c6475;
+    --pill-bg: rgba(18, 24, 38, 0.06);
+    --emerald: #0d8a59;
+    --emerald-bg: rgba(13, 138, 89, 0.12);
+    --emerald-glow: rgba(13, 138, 89, 0.14);
+    --cyan: #0b72b5;
+    --cyan-bg: rgba(11, 114, 181, 0.11);
+    --cyan-glow: rgba(11, 114, 181, 0.15);
+    --amber: #b86800;
+    --amber-bg: rgba(184, 104, 0, 0.12);
+    --amber-glow: rgba(184, 104, 0, 0.14);
+    --coral: #c92a2a;
+    --coral-bg: rgba(201, 42, 42, 0.11);
+    --coral-glow: rgba(201, 42, 42, 0.14);
+    --violet: #6741d9;
+    --violet-bg: rgba(103, 65, 217, 0.11);
+    --backdrop: rgba(15, 19, 28, 0.55);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100dvh;
+  }
+
+  /* Ambient glowing orbs */
+  .ambient {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(85px);
+    opacity: 0.42;
+  }
+  [data-theme="light"] .orb { opacity: 0.18; }
+  .orb-1 { width: 320px; height: 320px; top: -90px; right: -70px; background: #1d976c; }
+  .orb-2 { width: 300px; height: 300px; top: 240px; left: -110px; background: #1c7ed6; }
+  .orb-3 { width: 280px; height: 280px; bottom: -60px; right: -50px; background: #e67700; }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 14px 14px 42px;
+  }
+
+  /* Floating Top Island */
+  .top-island {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 7px 10px 7px 8px;
+    border-radius: 999px;
+    background: var(--shell);
+    border: 1px solid var(--shell-border);
+    margin-bottom: 14px;
+  }
+  .author {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+  .author img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid var(--emerald);
+    flex-shrink: 0;
+  }
+  .author-meta {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.18;
+    min-width: 0;
+  }
+  .author-name { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .author-sub { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+  .theme-toggle {
+    border: 1px solid var(--shell-border);
+    background: var(--pill-bg);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 6px 11px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .theme-toggle:active { transform: scale(0.94); }
+
+  /* Live Status & Headline */
+  .live-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--emerald-bg);
+    color: var(--emerald);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--emerald);
+    position: relative;
+    flex-shrink: 0;
+  }
+  .pulse-dot::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 2px solid var(--emerald);
+    animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+  @keyframes ping {
+    0% { transform: scale(0.75); opacity: 0.9; }
+    80%, 100% { transform: scale(1.9); opacity: 0; }
+  }
+
+  .countdown-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: var(--coral-bg);
+    color: var(--coral);
+    font-size: 11.5px;
+    font-weight: 800;
+    animation: softBlink 2.6s ease-in-out infinite;
+  }
+  @keyframes softBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.68; }
+  }
+
+  h1 {
+    font-size: clamp(24px, 6.4vw, 31px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+  }
+  h1 span {
+    background: linear-gradient(95deg, var(--emerald), var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ALL-RUSSIA HIGHLIGHT BANNER */
+  .russia-shell {
+    padding: 4px;
+    border-radius: 22px;
+    background: linear-gradient(125deg, var(--cyan-glow), rgba(255,255,255,0.03));
+    border: 1px solid rgba(76, 201, 255, 0.32);
+    margin-bottom: 14px;
+  }
+  .russia-core {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 13px;
+    border-radius: 18px;
+    background: var(--core);
+    box-shadow: inset 0 1px 0 var(--inner-hi);
+  }
+  .globe-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 13px;
+    background: var(--cyan-bg);
+    color: var(--cyan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .globe-badge::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 15px;
+    border: 1.5px solid var(--cyan);
+    opacity: 0.45;
+    animation: pulseBox 2.4s ease-in-out infinite;
+  }
+  @keyframes pulseBox {
+    0%, 100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.07); opacity: 0.12; }
+  }
+  .russia-text strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--cyan);
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+  .russia-text span {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  /* Interactive Filter Chips */
+  .filters {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+    margin-bottom: 14px;
+  }
+  .filters::-webkit-scrollbar { display: none; }
+  .chip {
+    border: 1px solid var(--shell-border);
+    background: var(--core);
+    color: var(--muted);
+    padding: 8px 13px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .chip.active {
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+    transform: translateY(-1px);
+  }
+
+  .filter-hint {
+    display: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--cyan);
+    background: var(--cyan-bg);
+    border: 1px solid rgba(76, 201, 255, 0.25);
+    padding: 9px 13px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+  }
+  .filter-hint.show { display: block; }
+
+  /* BENTO GRID */
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .span-2 { grid-column: span 2; }
+  @media (max-width: 359px) {
+    .bento { grid-template-columns: 1fr; }
+    .span-2 { grid-column: span 1; }
+  }
+
+  /* Double-Bezel Card */
+  .tile-shell {
+    padding: 4px;
+    border-radius: 24px;
+    background: var(--shell);
+    border: 1px solid var(--shell-border);
+    cursor: pointer;
+    transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1), border-color 0.3s ease;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: enterUp 0.38s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+  }
+  .tile-shell:nth-child(1) { animation-delay: 0.01s; }
+  .tile-shell:nth-child(2) { animation-delay: 0.03s; }
+  .tile-shell:nth-child(3) { animation-delay: 0.05s; }
+  .tile-shell:nth-child(4) { animation-delay: 0.07s; }
+  .tile-shell:nth-child(5) { animation-delay: 0.09s; }
+  .tile-shell:nth-child(6) { animation-delay: 0.11s; }
+  .tile-shell:nth-child(7) { animation-delay: 0.13s; }
+  .tile-shell[data-tone="violet"]  { border-color: rgba(176, 136, 255, 0.26); }
+  .tile-shell:nth-child(9) { animation-delay: 0.17s; }
+
+  @keyframes enterUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .tile-shell:active { transform: scale(0.975); }
+  .tile-shell.hidden-tile { display: none; }
+
+  .tile-shell[data-tone="emerald"] { border-color: rgba(46, 229, 157, 0.28); background: linear-gradient(155deg, var(--emerald-glow), var(--shell) 55%); }
+  .tile-shell[data-tone="cyan"]    { border-color: rgba(76, 201, 255, 0.30); background: linear-gradient(155deg, var(--cyan-glow), var(--shell) 55%); }
+  .tile-shell[data-tone="amber"]   { border-color: rgba(255, 184, 77, 0.28); background: linear-gradient(155deg, var(--amber-glow), var(--shell) 55%); }
+  .tile-shell[data-tone="coral"]   { border-color: rgba(255, 107, 107, 0.30); background: linear-gradient(155deg, var(--coral-glow), var(--shell) 55%); }
+  /* Referral Gold-Emerald Special Card */
+  .tile-shell[data-tone="referral"] {
+    border-color: rgba(255, 196, 77, 0.45);
+    background: linear-gradient(135deg, rgba(255, 184, 77, 0.28), rgba(46, 229, 157, 0.20) 55%, var(--shell));
+    box-shadow: 0 8px 28px rgba(255, 184, 77, 0.09);
+  }
+  .ref-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  @media (max-width: 420px) {
+    .ref-actions { grid-template-columns: 1fr; }
+  }
+  .ref-btn-primary {
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 7px 7px 14px;
+    border-radius: 999px;
+    background: linear-gradient(95deg, #ffb84d, #ffd479);
+    color: #1c1200;
+    font-size: 12.5px;
+    font-weight: 800;
+    transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .ref-btn-primary:active { transform: scale(0.97); }
+  .ref-btn-primary .arrow-circle {
+    background: rgba(0, 0, 0, 0.13);
+    color: #1c1200;
+  }
+  .ref-btn-share {
+    border: 1px solid var(--shell-border);
+    font: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 7px 7px 14px;
+    border-radius: 999px;
+    background: var(--pill-bg);
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 800;
+    transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .ref-btn-share:active { transform: scale(0.97); }
+
+  .tile-core {
+    height: 100%;
+    border-radius: 20px;
+    padding: 15px;
+    background: linear-gradient(170deg, var(--core-2), var(--core));
+    box-shadow: inset 0 1px 0 var(--inner-hi);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3.5px 9px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .b-emerald { background: var(--emerald-bg); color: var(--emerald); }
+  .b-cyan    { background: var(--cyan-bg); color: var(--cyan); }
+  .b-amber   { background: var(--amber-bg); color: var(--amber); }
+  .b-coral   { background: var(--coral-bg); color: var(--coral); }
+  .b-violet  { background: var(--violet-bg); color: var(--violet); }
+
+  .mini-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: softBlink 1.5s infinite;
+  }
+
+  .big-num {
+    font-size: clamp(26px, 7.2vw, 34px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.02;
+    font-variant-numeric: tabular-nums;
+  }
+  .span-2 .big-num {
+    font-size: clamp(30px, 8.2vw, 40px);
+  }
+  .big-num small {
+    font-size: 0.52em;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: -0.01em;
+  }
+  .accent-emerald { color: var(--emerald); }
+  .accent-cyan    { color: var(--cyan); }
+  .accent-amber   { color: var(--amber); }
+  .accent-coral   { color: var(--coral); }
+  .accent-violet  { color: var(--violet); }
+
+  .hook {
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.28;
+    color: var(--text);
+  }
+  .sub-hook {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    line-height: 1.28;
+    margin-top: 3px;
+  }
+
+  /* Button-in-Button CTA inside tile */
+  .tile-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 6px 6px 6px 12px;
+    border-radius: 999px;
+    background: var(--pill-bg);
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--text);
+    margin-top: 2px;
+  }
+  .arrow-circle {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--shell-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    flex-shrink: 0;
+    transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .tile-shell:hover .arrow-circle {
+    transform: translate(2px, -2px);
+  }
+
+  /* Personal Gift Hero Card (#8) */
+  .gift-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .gift-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--amber);
+    flex-shrink: 0;
+  }
+  .direct-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  @media (max-width: 380px) {
+    .direct-btns { grid-template-columns: 1fr; }
+  }
+  .main-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 7px 7px 15px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 0.3s cubic-bezier(0.32, 0.72, 0, 1);
+    position: relative;
+    overflow: hidden;
+  }
+  .main-btn:active { transform: scale(0.97); }
+  .btn-vk {
+    background: var(--emerald);
+    color: #06150e;
+  }
+  .btn-tg {
+    background: var(--pill-bg);
+    color: var(--text);
+    border: 1px solid var(--shell-border);
+  }
+  .main-btn .arrow-circle {
+    background: rgba(0, 0, 0, 0.14);
+    color: inherit;
+  }
+  .btn-tg .arrow-circle {
+    background: var(--shell-border);
+  }
+
+  /* Footer micro-note */
+  .foot-note {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.45;
+    color: var(--muted);
+    padding: 0 6px;
+  }
+
+  /* BOTTOM SHEET MODAL */
+  .sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    background: var(--backdrop);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 40;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .sheet-backdrop.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 8px 12px 20px;
+    transform: translateY(105%);
+    transition: transform 0.45s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .sheet.open { transform: translateY(0); }
+  .sheet-inner {
+    background: var(--core);
+    border: 1px solid var(--shell-border);
+    border-radius: 26px;
+    padding: 16px 18px 18px;
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.45);
+  }
+  .handle {
+    width: 38px;
+    height: 4px;
+    border-radius: 99px;
+    background: var(--shell-border);
+    margin: 0 auto 14px;
+  }
+  .sheet-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .sheet-num {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  .close-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--shell-border);
+    background: var(--pill-bg);
+    color: var(--muted);
+    font-size: 16px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .sheet-title {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+  .sheet-desc {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.42;
+    margin-bottom: 12px;
+  }
+  .region-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--cyan);
+    background: var(--cyan-bg);
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+  }
+  .copy-box {
+    background: var(--pill-bg);
+    border: 1px dashed var(--shell-border);
+    border-radius: 14px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    cursor: pointer;
+  }
+  .copy-lbl {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 3px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .copy-txt {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+  }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<div class="wrap">
+  <!-- Top Island -->
+  <header class="top-island">
+    <div class="author">
+      <img src="avatar.jpg" alt="Денис Тарасов">
+      <div class="author-meta">
+        <span class="author-name">Денис Тарасов</span>
+        <span class="author-sub">«Адвекс Юнит» · подарок-витрина</span>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeBtn" type="button">☀️ Светлая</button>
+  </header>
+
+  <!-- Live Status -->
+  <div class="live-row">
+    <span class="live-pill"><span class="pulse-dot"></span>Декабрь 2026</span>
+    <span class="countdown-pill" id="countdownPill">⏳ До смены правил: 20 дн.</span>
+  </div>
+
+  <h1>Главные выгоды декабря и <span>что изменится с&nbsp;1&nbsp;января</span></h1>
+
+  <!-- All-Russia Highlight -->
+  <div class="russia-shell" id="russiaBanner">
+    <div class="russia-core">
+      <div class="globe-badge">🌍</div>
+      <div class="russia-text">
+        <strong>Доступно из любого города России</strong>
+        <span>Покупка в Петербурге онлайн без приезда · разбор вопросов по вашему региону</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Filters -->
+  <div class="filters" role="tablist">
+    <button class="chip active" data-filter="all" type="button">✨ Все</button>
+    <button class="chip" data-filter="bonus" type="button">💸 Мне не нужно → 15 000 ₽</button>
+    <button class="chip" data-filter="region" type="button">🌍 Я из другого города</button>
+    <button class="chip" data-filter="buy" type="button">🏙 Скидки декабря</button>
+    <button class="chip" data-filter="jan" type="button">⚡ С 1 января</button>
+  </div>
+
+  <div class="filter-hint" id="regionHint">
+    🌍 Все карточки ниже работают дистанционно: видеопоказ, одобрение и электронная сделка без поездки в Петербург.
+  </div>
+
+  <!-- BENTO GRID -->
+  <main class="bento" id="bentoGrid">
+
+    <!-- 1. -30% Hero -->
+    <article class="tile-shell span-2" data-tone="emerald" data-cats="buy,region" data-key="skidka30">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-emerald"><span class="mini-dot"></span>Сгорает в декабре</span>
+          <span class="badge b-cyan">🌍 Можно онлайн</span>
+        </div>
+        <div>
+          <div class="big-num accent-emerald">−30% <small>· минус 5,68 млн ₽</small></div>
+          <div class="hook" style="margin-top:6px">Квартира с отделкой в 3 минутах от метро — дом сдают в этом году</div>
+          <div class="sub-hook">Последние квартиры: 13,24 млн ₽ вместо 18,92 млн ₽</div>
+        </div>
+        <div class="tile-cta">
+          <span>Узнать, что за дом и планировку</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2. Regional Online Purchase -->
+    <article class="tile-shell" data-tone="cyan" data-cats="region,buy" data-key="online">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-cyan"><span class="mini-dot"></span>Вся Россия</span>
+        </div>
+        <div>
+          <div class="big-num accent-cyan">0 ₽ <small>комиссия</small></div>
+          <div class="hook" style="margin-top:6px">Купить в Петербурге не выезжая из своего города</div>
+          <div class="sub-hook">Детям на учёбу, для сдачи или переезда</div>
+        </div>
+        <div class="tile-cta">
+          <span>Как это устроено</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. 20 000 rub/mo -->
+    <article class="tile-shell" data-tone="amber" data-cats="buy,region" data-key="rassrochka">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-amber"><span class="mini-dot"></span>Хит декабря</span>
+        </div>
+        <div>
+          <div class="big-num accent-amber">20 000 ₽<small>/мес</small></div>
+          <div class="hook" style="margin-top:6px">Рассрочка от застройщика до 2028 года</div>
+          <div class="sub-hook">Взнос от 10% или материнским капиталом</div>
+        </div>
+        <div class="tile-cta">
+          <span>Посмотреть расчёт</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- REFERRAL 15 000 RUB HERO CARD -->
+    <article class="tile-shell span-2" data-tone="referral" data-cats="bonus,region" data-key="partner" id="partnerTile">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-amber"><span class="mini-dot"></span>Вам сейчас не актуально?</span>
+          <span class="badge b-emerald">Бонус за рекомендацию</span>
+        </div>
+        <div>
+          <div class="big-num accent-amber">15 000 ₽ <small>· подарим вам</small></div>
+          <div class="hook" style="margin-top:6px">Знакомые или родные хотят купить, продать или вложить в недвижимость? Порекомендуйте нас — заплатим 15 000 ₽ за сделку</div>
+          <div class="sub-hook">Им — честный подбор и новостройки без комиссии, вам — приятный бонус. Любой город России.</div>
+        </div>
+        <div class="ref-actions">
+          <button class="ref-btn-primary" type="button" data-open-partner="1">
+            <span>Порекомендовать знакомого</span>
+            <span class="arrow-circle">↗</span>
+          </button>
+          <button class="ref-btn-share" type="button" id="shareVitrinaBtn">
+            <span id="shareBtnLabel">Переслать витрину другу</span>
+            <span class="arrow-circle">⌲</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4. Rates 3.5% & 11.9% -->
+    <article class="tile-shell" data-tone="emerald" data-cats="buy,region" data-key="stavki">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-emerald">Ниже рынка</span>
+        </div>
+        <div>
+          <div class="big-num">3,5% <small>и</small> 11,9%</div>
+          <div class="hook" style="margin-top:6px">Спецставки декабря от застройщиков</div>
+          <div class="sub-hook">Семейная 3,5% · для всех без льгот 11,9%</div>
+        </div>
+        <div class="tile-cta">
+          <span>Проверить под себя</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5. 4 New Starts -->
+    <article class="tile-shell" data-tone="violet" data-cats="buy,region" data-key="starty">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-violet">Первые цены</span>
+        </div>
+        <div>
+          <div class="big-num accent-violet">4 старта</div>
+          <div class="hook" style="margin-top:6px">Новые дома декабря в Петербурге и у Невы</div>
+          <div class="sub-hook">Плюс закрытый лист ожидания в центре</div>
+        </div>
+        <div class="tile-cta">
+          <span>Получить список</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6. Jan 1 Tax up to 22% -->
+    <article class="tile-shell" data-tone="coral" data-cats="jan,region" data-key="nalog">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-coral"><span class="mini-dot"></span>С 1 января · вся РФ</span>
+        </div>
+        <div>
+          <div class="big-num accent-coral">до 22%</div>
+          <div class="hook" style="margin-top:6px">Новый налог при продаже свежих квартир</div>
+          <div class="sub-hook">Доход сложат с вашей официальной зарплатой</div>
+        </div>
+        <div class="tile-cta">
+          <span>Кого коснётся?</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 7. Jan 1 Housing Deposit 10M -->
+    <article class="tile-shell" data-tone="emerald" data-cats="jan,region" data-key="vklad">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-emerald">С 1 января · вся РФ</span>
+        </div>
+        <div>
+          <div class="big-num accent-emerald">10 млн ₽</div>
+          <div class="hook" style="margin-top:6px">Новый вклад на жильё с госзащитой АСВ</div>
+          <div class="sub-hook">Страховка в 7 раз выше обычного вклада</div>
+        </div>
+        <div class="tile-cta">
+          <span>Узнать условия</span>
+          <span class="arrow-circle">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 8. Personal 30-min Gift -->
+    <article class="tile-shell span-2" data-tone="amber" data-cats="all,region,buy,jan" data-direct="true">
+      <div class="tile-core">
+        <div class="badge-row">
+          <span class="badge b-amber"><span class="mini-dot"></span>Личный подарок</span>
+          <span class="badge b-cyan">🌍 Любой город России</span>
+        </div>
+        <div class="gift-top">
+          <img class="gift-avatar" src="avatar.jpg" alt="Денис Тарасов">
+          <div>
+            <div class="big-num accent-amber" style="font-size:clamp(24px,6.5vw,32px)">30 минут · бесплатно</div>
+            <div class="hook" style="margin-top:3px">Спокойно разберём вашу ситуацию: купить, продать или вложить деньги</div>
+          </div>
+        </div>
+        <div class="direct-btns">
+          <a class="main-btn btn-vk" href="https://vk.com/write2180628" target="_blank" rel="noopener">
+            <span>Написать во ВКонтакте</span>
+            <span class="arrow-circle">↗</span>
+          </a>
+          <a class="main-btn btn-tg" href="https://t.me/DenisTarasovSpb" target="_blank" rel="noopener">
+            <span>Написать в Telegram</span>
+            <span class="arrow-circle">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <p class="foot-note">
+    Пишите из любого города России · Новостройки по цене застройщика без комиссии.<br>
+    Цены, ставки и расчёты актуальны на декабрь 2026 года. Рассрочка и скидки от застройщиков. Не является публичной офертой.
+  </p>
+</div>
+
+<!-- Interactive Bottom Sheet -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="sheet-inner">
+    <div class="handle"></div>
+    <div class="sheet-head">
+      <div class="sheet-num" id="sNum">−30%</div>
+      <button class="close-btn" id="closeSheet" type="button" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="sheet-title" id="sTitle"></div>
+    <div class="sheet-desc" id="sDesc"></div>
+    <div class="region-tag" id="sRegion">🌍 Доступно дистанционно из любого города России</div>
+
+    <div class="copy-box" id="copyBox">
+      <div class="copy-lbl"><span>Готовый вопрос (нажмите, чтобы скопировать)</span><span id="copyStatus">Копировать ⎘</span></div>
+      <div class="copy-txt" id="sPrompt"></div>
+    </div>
+
+    <div class="direct-btns">
+      <a class="main-btn btn-vk" id="vkLink" href="https://vk.com/write2180628" target="_blank" rel="noopener">
+        <span>Спросить в ВК</span>
+        <span class="arrow-circle">↗</span>
+      </a>
+      <a class="main-btn btn-tg" id="tgLink" href="https://t.me/DenisTarasovSpb" target="_blank" rel="noopener">
+        <span>Спросить в Telegram</span>
+        <span class="arrow-circle">↗</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const DETAILS = {
+    skidka30: {
+      num: "−30% · −5,68 млн ₽",
+      color: "var(--emerald)",
+      title: "Евротрёшка 46,6 м² с отделкой в 3 минутах от метро",
+      desc: "Дом сдают уже в этом году: 13,24 млн ₽ вместо 18,92 млн ₽ на последние квартиры. Названия ЖК в открытом доступе не пишу — пришлю планировку и дом лично.",
+      region: "🌍 Можно забронировать и провести сделку онлайн из любого города РФ",
+      prompt: "Денис, привет! Пришли подробности и планировку по квартире у метро со скидкой 30%."
+    },
+    online: {
+      num: "Онлайн · 0 ₽ комиссии",
+      color: "var(--cyan)",
+      title: "Покупка квартиры в Петербурге из любого региона России",
+      desc: "Подбираю варианты по ценам застройщиков, снимаю живое видео локации, помогаю с одобрением, а сделка проходит электронно через банк — приезжать не нужно.",
+      region: "🌍 Более половины моих друзей и подписчиков — из других городов России",
+      prompt: "Денис, привет! Хочу узнать, как проходит покупка в Петербурге дистанционно из другого города."
+    },
+    rassrochka: {
+      num: "20 000 ₽ в месяц",
+      color: "var(--amber)",
+      title: "Рассрочка от застройщика до лета 2028 года",
+      desc: "Есть варианты в 12 км от КАД (взнос от 10%) и во Всеволожске с готовой отделкой, где весь первый взнос 730 000 ₽ можно закрыть материнским капиталом.",
+      region: "🌍 Оформляется онлайн из любого региона России, без комиссии",
+      prompt: "Денис, привет! Пришли расчёт и планировки по рассрочке за 20 000 ₽ в месяц."
+    },
+    stavki: {
+      num: "3,5% и 11,9%",
+      color: "var(--emerald)",
+      title: "Декабрьские спецставки ниже обычной ипотеки",
+      desc: "У части застройщиков сейчас есть семейная ипотека 3,5% на весь срок (даже на готовые корпуса) и ставка 11,9%–13,9% для всех — без детей и IT. Сравню, где реальная выгода без скрытого удорожания.",
+      region: "🌍 Одобрение и сделка доступны дистанционно из любого города",
+      prompt: "Денис, привет! Давай проверим, какая спецставка декабря подойдёт под мою ситуацию."
+    },
+    starty: {
+      num: "4 старта декабря",
+      color: "var(--violet)",
+      title: "Вход по стартовым ценам до январского повышения",
+      desc: "В декабре вышли камерный дом в Московском районе, проект с видами на Неву, новый корпус с отделкой на юге и закрытый лист ожидания в историческом центре.",
+      region: "🌍 Фиксация цены на старте доступна из любого города России",
+      prompt: "Денис, привет! Пришли список декабрьских стартов продаж с ценами."
+    },
+    nalog: {
+      num: "НДФЛ до 22%",
+      color: "var(--coral)",
+      title: "С 1 января 2027 меняется расчёт налога с продажи жилья (ФЗ № 363-ФЗ)",
+      desc: "Если квартира в собственности меньше 3–5 лет, прибыль от продажи теперь сложат с вашей годовой зарплатой по шкале 13%–22%. Кто владел дольше срока — по-прежнему платит 0%.",
+      region: "🌍 Закон действует во всех регионах России — помогу прикинуть налог заранее",
+      prompt: "Денис, привет! Хочу проверить, попадаю ли я под новый налог при продаже квартиры в 2027 году."
+    },
+    vklad: {
+      num: "Страховка 10 млн ₽",
+      color: "var(--emerald)",
+      title: "С 1 января 2027 запускают «Договор жилищных сбережений» (ФЗ № 230-ФЗ)",
+      desc: "Новый целевой банковский вклад на покупку жилья или первый взнос. Государство страхует сумму до 10 млн ₽ отдельно от обычных вкладов (где лимит всего 1,4 млн ₽).",
+      region: "🌍 Работает в банках по всей России с 1 января 2027 года",
+      prompt: "Денис, привет! Расскажи коротко, выгодно ли копить первый взнос через новый жилищный вклад?"
+    },
+    partner: {
+      num: "15 000 ₽ за рекомендацию",
+      color: "var(--amber)",
+      title: "Партнёрский бонус за сделку с вашим знакомым или родственником",
+      desc: "Напишите мне, кому из близких или коллег сейчас нужна помощь с покупкой, продажей или вложением в жильё. Бережно проконсультируем без навязывания, а после сделки переведём вам 15 000 ₽.",
+      region: "🌍 Считаются сделки и по Петербургу (онлайн из любого региона), и по вашим задачам",
+      prompt: "Денис, привет! Мне самому сейчас не актуально, но у знакомых есть квартирный вопрос — хочу порекомендовать тебя за бонус 15 000 ₽."
+    }
+  };
+
+  // Dynamic countdown to Jan 1, 2027
+  (function updateCountdown() {
+    const now = new Date();
+    const jan1 = new Date(2027, 0, 1);
+    const diff = Math.ceil((jan1 - now) / 86400000);
+    const pill = document.getElementById("countdownPill");
+    if (diff > 0 && diff <= 40) {
+      pill.textContent = `⏳ До 1 января: ${diff} дн.`;
+    } else {
+      pill.textContent = `⚡ Правила зимы 2026/27`;
+    }
+  })();
+
+  // Theme switch
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("themeBtn");
+  let theme = localStorage.getItem("dt_vitrina_theme") || "dark";
+  function applyTheme(t) {
+    root.setAttribute("data-theme", t);
+    themeBtn.textContent = t === "dark" ? "☀️ Светлая" : "🌙 Тёмная";
+  }
+  applyTheme(theme);
+  themeBtn.addEventListener("click", () => {
+    theme = theme === "dark" ? "light" : "dark";
+    localStorage.setItem("dt_vitrina_theme", theme);
+    applyTheme(theme);
+  });
+
+  // Filters
+  const chips = document.querySelectorAll(".chip");
+  const tiles = document.querySelectorAll(".tile-shell");
+  const regionHint = document.getElementById("regionHint");
+
+  chips.forEach(chip => {
+    chip.addEventListener("click", () => {
+      const f = chip.dataset.filter;
+      chips.forEach(c => c.classList.toggle("active", c === chip));
+      regionHint.classList.toggle("show", f === "region");
+      tiles.forEach(tile => {
+        if (f === "all") {
+          tile.classList.remove("hidden-tile");
+        } else {
+          const cats = (tile.dataset.cats || "").split(",");
+          tile.classList.toggle("hidden-tile", !cats.includes(f));
+        }
+      });
+    });
+  });
+
+  // Bottom sheet logic
+  const sheet = document.getElementById("sheet");
+  const backdrop = document.getElementById("backdrop");
+  const sNum = document.getElementById("sNum");
+  const sTitle = document.getElementById("sTitle");
+  const sDesc = document.getElementById("sDesc");
+  const sRegion = document.getElementById("sRegion");
+  const sPrompt = document.getElementById("sPrompt");
+  const copyStatus = document.getElementById("copyStatus");
+  let currentPrompt = "";
+
+  function copyPromptText() {
+    if (!currentPrompt) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(currentPrompt).then(() => {
+        copyStatus.textContent = "Скопировано ✓";
+        setTimeout(() => { copyStatus.textContent = "Копировать ⎘"; }, 2200);
+      }).catch(() => {});
+    }
+  }
+
+  function openSheet(key) {
+    const d = DETAILS[key];
+    if (!d) return;
+    sNum.textContent = d.num;
+    sNum.style.color = d.color;
+    sTitle.textContent = d.title;
+    sDesc.textContent = d.desc;
+    sRegion.textContent = d.region;
+    sPrompt.textContent = "«" + d.prompt + "»";
+    currentPrompt = d.prompt;
+    copyStatus.textContent = "Копировать ⎘";
+    backdrop.classList.add("open");
+    sheet.classList.add("open");
+  }
+
+  function closeSheet() {
+    backdrop.classList.remove("open");
+    sheet.classList.remove("open");
+  }
+
+  tiles.forEach(tile => {
+    if (tile.dataset.direct === "true") return;
+    tile.addEventListener("click", (e) => {
+      if (e.target.closest("#shareVitrinaBtn")) return;
+      openSheet(tile.dataset.key);
+    });
+  });
+
+  const shareBtn = document.getElementById("shareVitrinaBtn");
+  const shareLbl = document.getElementById("shareBtnLabel");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", async (e) => {
+      e.stopPropagation();
+      const shareText = "Смотри, полезная витрина по скидкам декабря на квартиры и новым правилам с 1 января (плюс бесплатный разбор на 30 минут с Денисом Тарасовым):";
+      const shareUrl = location.href.split("#")[0];
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Скидки декабря и изменения с 1 января", text: shareText, url: shareUrl });
+          return;
+        } catch (_) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareText + " " + shareUrl).then(() => {
+          shareLbl.textContent = "Ссылка скопирована — перешли другу ✓";
+          setTimeout(() => { shareLbl.textContent = "Переслать витрину другу"; }, 2600);
+        }).catch(() => {});
+      }
+    });
+  }
+
+  document.getElementById("closeSheet").addEventListener("click", closeSheet);
+  backdrop.addEventListener("click", closeSheet);
+  document.getElementById("copyBox").addEventListener("click", copyPromptText);
+  document.getElementById("vkLink").addEventListener("click", copyPromptText);
+  document.getElementById("tgLink").addEventListener("click", copyPromptText);
+</script>
+</body>
+</html>
