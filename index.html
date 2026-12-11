@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-<title>Закрытая витрина: декабрь 2026 — январь 2027 · Денис Тарасов</title>
-<meta name="description" content="Скидки и старты продаж декабря, изменения по недвижимости с 1 января 2027 года и бесплатный разбор ситуации из любого города России.">
+<title>Недвижимость: условия декабря и изменения с 1 января · Денис Тарасов</title>
+<meta name="description" content="Недвижимость: главные условия декабря, изменения с 1 января 2027 года и бесплатный разбор ситуации из любого города России.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Скидки декабря и изменения с 1 января · Денис Тарасов">
+<meta property="og:title" content="Денис Тарасов | Недвижимость — условия декабря и изменения с 1 января">
 <meta property="og:description" content="Короткая витрина по недвижимости: главные предложения декабря, новые правила с 2027 года, бесплатная консультация из любого города и бонус 15 000 ₽ за рекомендацию.">
 <meta property="og:url" content="https://denistarasovspb.github.io/podarok/">
 <meta property="og:image" content="https://denistarasovspb.github.io/podarok/avatar.jpg">
@@ -138,15 +138,15 @@
     line-height: 1.18;
     min-width: 0;
   }
-  .author-name { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .author-sub { font-size: 11px; color: var(--muted); font-weight: 600; }
+  .author-name { font-size: clamp(12px, 3.5vw, 13.5px); font-weight: 800; white-space: nowrap; }
+  .author-sub { font-size: 11px; color: var(--muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
   .theme-toggle {
     border: 1px solid var(--shell-border);
     background: var(--pill-bg);
     color: var(--text);
     border-radius: 999px;
-    padding: 6px 11px;
+    padding: 6px 10px;
     font: inherit;
     font-size: 12px;
     font-weight: 700;
@@ -291,21 +291,19 @@
   /* Interactive Filter Chips */
   .filters {
     display: flex;
+    flex-wrap: wrap;
     gap: 7px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding-bottom: 4px;
+    padding-bottom: 2px;
     margin-bottom: 14px;
   }
-  .filters::-webkit-scrollbar { display: none; }
   .chip {
     border: 1px solid var(--shell-border);
     background: var(--core);
     color: var(--muted);
-    padding: 8px 13px;
+    padding: 7px 11px;
     border-radius: 999px;
     font: inherit;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 700;
     white-space: nowrap;
     cursor: pointer;
@@ -558,14 +556,15 @@
     gap: 8px;
     margin-top: 4px;
   }
-  @media (max-width: 380px) {
+  .direct-btns .btn-full { grid-column: 1 / -1; }
+  @media (max-width: 340px) {
     .direct-btns { grid-template-columns: 1fr; }
   }
   .main-btn {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
-    padding: 7px 7px 7px 15px;
+    padding: 7px 7px 7px 14px;
     border-radius: 999px;
     text-decoration: none;
     font-size: 13px;
@@ -584,11 +583,17 @@
     color: var(--text);
     border: 1px solid var(--shell-border);
   }
+  .btn-max {
+    background: var(--violet-bg);
+    color: var(--text);
+    border: 1px solid rgba(176, 136, 255, 0.32);
+  }
   .main-btn .arrow-circle {
     background: rgba(0, 0, 0, 0.14);
     color: inherit;
   }
-  .btn-tg .arrow-circle {
+  .btn-tg .arrow-circle,
+  .btn-max .arrow-circle {
     background: var(--shell-border);
   }
 
@@ -730,11 +735,11 @@
     <div class="author">
       <img src="avatar.jpg" alt="Денис Тарасов">
       <div class="author-meta">
-        <span class="author-name">Денис Тарасов</span>
-        <span class="author-sub">«Адвекс Юнит» · подарок-витрина</span>
+        <span class="author-name">Денис Тарасов | Недвижимость</span>
+        <span class="author-sub">«Адвекс Юнит» · СПб и вся Россия</span>
       </div>
     </div>
-    <button class="theme-toggle" id="themeBtn" type="button">☀️ Светлая</button>
+    <button class="theme-toggle" id="themeBtn" type="button" aria-label="Сменить тему">☀️</button>
   </header>
 
   <!-- Live Status -->
@@ -743,7 +748,7 @@
     <span class="countdown-pill" id="countdownPill">⏳ До смены правил: 20 дн.</span>
   </div>
 
-  <h1>Главные выгоды декабря и <span>что изменится с&nbsp;1&nbsp;января</span></h1>
+  <h1>Недвижимость: главные условия декабря и <span>что изменится с&nbsp;1&nbsp;января</span></h1>
 
   <!-- All-Russia Highlight -->
   <div class="russia-shell" id="russiaBanner">
@@ -939,12 +944,16 @@
           </div>
         </div>
         <div class="direct-btns">
-          <a class="main-btn btn-vk" href="https://vk.com/write2180628" target="_blank" rel="noopener">
+          <a class="main-btn btn-vk btn-full" href="https://vk.com/write2180628" target="_blank" rel="noopener">
             <span>Написать во ВКонтакте</span>
             <span class="arrow-circle">↗</span>
           </a>
           <a class="main-btn btn-tg" href="https://t.me/DenisTarasovSpb" target="_blank" rel="noopener">
-            <span>Написать в Telegram</span>
+            <span>В Telegram</span>
+            <span class="arrow-circle">↗</span>
+          </a>
+          <a class="main-btn btn-max" href="https://max.ru/u/f9LHodD0cOIwo3nVs81tvAnbVUolsgU2_Q6S1A3hZ1N33ApBToAAvbbd0tg" target="_blank" rel="noopener">
+            <span>В MAX</span>
             <span class="arrow-circle">↗</span>
           </a>
         </div>
@@ -978,12 +987,16 @@
     </div>
 
     <div class="direct-btns">
-      <a class="main-btn btn-vk" id="vkLink" href="https://vk.com/write2180628" target="_blank" rel="noopener">
-        <span>Спросить в ВК</span>
+      <a class="main-btn btn-vk btn-full" id="vkLink" href="https://vk.com/write2180628" target="_blank" rel="noopener">
+        <span>Спросить во ВКонтакте</span>
         <span class="arrow-circle">↗</span>
       </a>
       <a class="main-btn btn-tg" id="tgLink" href="https://t.me/DenisTarasovSpb" target="_blank" rel="noopener">
-        <span>Спросить в Telegram</span>
+        <span>В Telegram</span>
+        <span class="arrow-circle">↗</span>
+      </a>
+      <a class="main-btn btn-max" id="maxLink" href="https://max.ru/u/f9LHodD0cOIwo3nVs81tvAnbVUolsgU2_Q6S1A3hZ1N33ApBToAAvbbd0tg" target="_blank" rel="noopener">
+        <span>В MAX</span>
         <span class="arrow-circle">↗</span>
       </a>
     </div>
@@ -1054,7 +1067,7 @@
       title: "Партнёрский бонус за сделку с вашим знакомым или родственником",
       desc: "Напишите мне, кому из близких или коллег сейчас нужна помощь с покупкой, продажей или вложением в жильё. Бережно проконсультируем без навязывания, а после сделки переведём вам 15 000 ₽.",
       region: "🌍 Считаются сделки и по Петербургу (онлайн из любого региона), и по вашим задачам",
-      prompt: "Денис, привет! Мне самому сейчас не актуально, но у знакомых есть квартирный вопрос — хочу порекомендовать тебя за бонус 15 000 ₽."
+      prompt: "Денис, привет! Мне сейчас не актуально, но у знакомых есть квартирный вопрос — хочу порекомендовать тебя за бонус 15 000 ₽."
     }
   };
 
@@ -1077,7 +1090,7 @@
   let theme = localStorage.getItem("dt_vitrina_theme") || "dark";
   function applyTheme(t) {
     root.setAttribute("data-theme", t);
-    themeBtn.textContent = t === "dark" ? "☀️ Светлая" : "🌙 Тёмная";
+    themeBtn.textContent = t === "dark" ? "☀️" : "🌙";
   }
   applyTheme(theme);
   themeBtn.addEventListener("click", () => {
@@ -1183,6 +1196,7 @@
   document.getElementById("copyBox").addEventListener("click", copyPromptText);
   document.getElementById("vkLink").addEventListener("click", copyPromptText);
   document.getElementById("tgLink").addEventListener("click", copyPromptText);
+  document.getElementById("maxLink").addEventListener("click", copyPromptText);
 </script>
 </body>
 </html>
